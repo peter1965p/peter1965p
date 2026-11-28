@@ -33,6 +33,10 @@ Ich entwickle Software, die skaliert — im Web, auf dem Desktop, in der Cloud u
 
 ![Visual Death Studio – visueller Web-Editor](./asset/vds-visueller-editor.png)
 
+**[Visual Death Art](https://github.com/peter1965p/visual-death-art)** — Die Schwester für Bilder: Idee eintippen, Befehl von der KI verbessern lassen, in Sekunden ein Bild erzeugen (FLUX.2 über den eigenen Cloudflare-Worker) und das Banner selbst darüberlegen. Qt-App für Linux mit Galerie und Vorlagenbild.
+
+![Visual Death Art](./asset/vda-fenster.png)
+
 **SoftCenter** — Software Center für Arch/CachyOS (pacman + AUR) mit PySide6: Paketsuche, kuratierter Katalog, Systemübersicht und Desktop-Berater. Dazu die **Auto-Update-Oberfläche**: Btrfs-Snapshot vorab, System und AUR-Pakete nach Zeitplan aktualisieren, Mirror-Bewertung, Sicherheitsprüfung und ein Ablaufprotokoll pro Lauf.
 
 ![SoftCenter – automatische Updates](./asset/softcenter-updates.png)
