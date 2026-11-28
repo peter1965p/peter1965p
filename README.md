@@ -41,9 +41,9 @@ Ich entwickle Software, die skaliert — im Web, auf dem Desktop, in der Cloud u
 
 ![Visual Death Route](./asset/vdr-fenster.png)
 
-**SoftCenter** — Software Center für Arch/CachyOS (pacman + AUR) mit PySide6: Paketsuche, kuratierter Katalog, Systemübersicht und Desktop-Berater. Dazu die **Auto-Update-Oberfläche**: Btrfs-Snapshot vorab, System und AUR-Pakete nach Zeitplan aktualisieren, Mirror-Bewertung, Sicherheitsprüfung und ein Ablaufprotokoll pro Lauf.
+**[Visual Death SysUpdate](https://github.com/peter1965p/auto-update-gui)** (früher SoftCenter) — Software, System und Updates an einem Ort für Arch/CachyOS: Pakete suchen und installieren ohne Konsole, Updates nach Zeitplan mit Btrfs-Snapshot, Sicherheitsprüfung, Mirror-Bewertung und ein Ablaufprotokoll pro Lauf.
 
-![SoftCenter – automatische Updates](./asset/softcenter-updates.png)
+![Visual Death SysUpdate](./asset/vdsu-updates.png)
 
 **[Plexora](https://github.com/peter1965p/plexora)** — CRM, Projekte, HR, Finanzen, Support: eine Plattform statt zehn Tools. Multi-Tenant-SaaS, gebaut von einem Entwickler, der selbst weiß, wie es sich anfühlt, zwischen zehn Systemen zu jonglieren. Review: (https://www.plexora.eu)
 
