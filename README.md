@@ -41,7 +41,7 @@ Ich entwickle Software, die skaliert — im Web, auf dem Desktop, in der Cloud u
 
 ![Visual Death Route](./asset/vdr-fenster.png)
 
-**[Visual Death SysUpdate](https://github.com/peter1965p/auto-update-gui)** (früher SoftCenter) — Software, System und Updates an einem Ort für Arch/CachyOS: Pakete suchen und installieren ohne Konsole, Updates nach Zeitplan mit Btrfs-Snapshot, Sicherheitsprüfung, Mirror-Bewertung und ein Ablaufprotokoll pro Lauf.
+**[Visual Death SysUpdate](https://github.com/peter1965p/auto-update-gui)** (früher SoftCenter) — Software, System und Updates an einem Ort für Arch/CachyOS: Einrichtungs-Assistent (Gaming, Entwicklung, Heimserver) mit Rechner-Prüfung, Umstiegshilfe von Windows, Docker-Verwaltung, Pakete installieren ohne Konsole, Updates nach Zeitplan mit Btrfs-Snapshot, Sicherheitsprüfung, Mirror-Bewertung und ein Ablaufprotokoll pro Lauf.
 
 ![Visual Death SysUpdate](./asset/vdsu-updates.png)
 
