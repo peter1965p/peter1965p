@@ -37,6 +37,10 @@ Ich entwickle Software, die skaliert — im Web, auf dem Desktop, in der Cloud u
 
 ![Visual Death Art](./asset/vda-fenster.png)
 
+**[Visual Death Route](https://github.com/peter1965p/visual-death-route)** — Routenplaner für Linux: mehrere Wege mit Spritkosten, Verkehrsmeldungen der Autobahn GmbH, Fahrweise-Vorschlag, Tankbuch und Abgleich mit der eigenen PostgreSQL. Aufs Handy geht es per QR-Code.
+
+![Visual Death Route](./asset/vdr-fenster.png)
+
 **SoftCenter** — Software Center für Arch/CachyOS (pacman + AUR) mit PySide6: Paketsuche, kuratierter Katalog, Systemübersicht und Desktop-Berater. Dazu die **Auto-Update-Oberfläche**: Btrfs-Snapshot vorab, System und AUR-Pakete nach Zeitplan aktualisieren, Mirror-Bewertung, Sicherheitsprüfung und ein Ablaufprotokoll pro Lauf.
 
 ![SoftCenter – automatische Updates](./asset/softcenter-updates.png)
