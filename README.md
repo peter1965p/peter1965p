@@ -8,6 +8,8 @@ Ich entwickle Software, die skaliert — im Web, auf dem Desktop, in der Cloud u
 
 📍 Manderscheid, Vulkaneifel · 🌐 [paeffgen-it.de](https://paeffgen-it.de) | [Plexora Project](https://www.plexora.eu)
 
+[![Sponsor](https://img.shields.io/badge/Sponsor-I%20need%20a%20Dollar%20or%20Coffee-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/peter1965p)
+
 ---
 
 ### 🛠️ Tech-Stack
