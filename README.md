@@ -2,6 +2,13 @@
 
 # Hi, ich bin Peter Päffgen 👋
 
+## 🐧 [Visual Death: alle meine Projekte auf einen Blick →](https://github.com/peter1965p/visual-death)
+
+<a href="https://github.com/peter1965p/visual-death"><img src="https://raw.githubusercontent.com/peter1965p/visual-death/HEAD/docs/header-v2.jpg" width="100%" alt="Programmier-Pinguin: zur Übersicht aller Visual-Death-Projekte"></a>
+
+Datenbank-Studio, IDE, Mail-Client, Android-Apps und eine eigene Linux-Distribution, jeweils mit Status und Screenshot.
+
+
 **Senior Full-Stack & Multi-Platform Engineer** — 40+ Jahre IT-Erfahrung, framework-agnostisch und produktorientiert.
 
 Ich entwickle Software, die skaliert — im Web, auf dem Desktop, in der Cloud und auf mobilen Geräten. Ich verbinde moderne Technologien mit tiefem System-Know-how und baue Lösungen, die nicht nur funktionieren, sondern Bestand haben.
@@ -30,8 +37,6 @@ Ich entwickle Software, die skaliert — im Web, auf dem Desktop, in der Cloud u
 ---
 
 ### 🚀 Ausgewählte Projekte
-
-➡️ **Alle Visual-Death-Projekte mit Status auf einen Blick: [visual-death](https://github.com/peter1965p/visual-death)**
 
 **[Visual Death Studio](https://github.com/peter1965p/visual-death-studio)** — Native Qt-IDE mit Neon-Oberfläche, inspiriert von Visual Studio: Formular-Designer, Debugger, IntelliSense und Claude-Anbindung. Dazu ein **visueller Web-Editor**: Laravel-, React-, Vue- oder HTML-Seiten per Drag & Drop bauen und bearbeiten, die Änderungen landen sauber im Quellcode. Mit Import und Export (Qt Creator, Visual Studio, VS Code …), Git, Live Share, Datenbank-Explorer, Profiler und Selbst-Update über GitHub-Releases.
 
