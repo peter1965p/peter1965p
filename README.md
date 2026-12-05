@@ -31,6 +31,8 @@ Ich entwickle Software, die skaliert — im Web, auf dem Desktop, in der Cloud u
 
 ### 🚀 Ausgewählte Projekte
 
+➡️ **Alle Visual-Death-Projekte mit Status auf einen Blick: [visual-death](https://github.com/peter1965p/visual-death)**
+
 **[Visual Death Studio](https://github.com/peter1965p/visual-death-studio)** — Native Qt-IDE mit Neon-Oberfläche, inspiriert von Visual Studio: Formular-Designer, Debugger, IntelliSense und Claude-Anbindung. Dazu ein **visueller Web-Editor**: Laravel-, React-, Vue- oder HTML-Seiten per Drag & Drop bauen und bearbeiten, die Änderungen landen sauber im Quellcode. Mit Import und Export (Qt Creator, Visual Studio, VS Code …), Git, Live Share, Datenbank-Explorer, Profiler und Selbst-Update über GitHub-Releases.
 
 ![Visual Death Studio – visueller Web-Editor](./asset/vds-visueller-editor.png)
