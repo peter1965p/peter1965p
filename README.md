@@ -9,7 +9,7 @@
 Datenbank-Studio, IDE, Mail-Client, Android-Apps und eine eigene Linux-Distribution, jeweils mit Status und Screenshot.
 
 
-**Senior Full-Stack & Multi-Platform Engineer** — 40+ Jahre IT-Erfahrung, framework-agnostisch und produktorientiert.
+**Systemadministrator & Entwickler**, 40+ Jahre IT · Linux, Proxmox, Python · Eigene Werkzeuge vom Installer bis zur KI
 
 Ich entwickle Software, die skaliert — im Web, auf dem Desktop, in der Cloud und auf mobilen Geräten. Ich verbinde moderne Technologien mit tiefem System-Know-how und baue Lösungen, die nicht nur funktionieren, sondern Bestand haben.
 
