@@ -56,7 +56,7 @@ Ich entwickle Software, die skaliert — im Web, auf dem Desktop, in der Cloud u
 
 **[Visual Death SysUpdate](https://github.com/peter1965p/auto-update-gui)** (früher SoftCenter) — Software, System und Updates an einem Ort für Arch/CachyOS: Einrichtungs-Assistent (Gaming, Entwicklung, Heimserver) mit Rechner-Prüfung, Umstiegshilfe von Windows, Docker-Verwaltung, Pakete installieren ohne Konsole, Updates nach Zeitplan mit Btrfs-Snapshot, Sicherheitsprüfung, Mirror-Bewertung und ein Ablaufprotokoll pro Lauf.
 
-![Visual Death SysUpdate](./asset/vdsu-updates.png)
+![Visual Death SysUpdate](./asset/vdsu-updates-dark.png)
 
 **[Plexora](https://www.plexora.eu)** — CRM, Projekte, HR, Finanzen, Support: eine Plattform statt zehn Tools. Multi-Tenant-SaaS auf AWS (Nuxt 4, Lambda, DynamoDB, Cognito) mit E-Rechnung (XRechnung, ZUGFeRD) und über 1.300 automatischen Tests. Mit KI-Unterstützung (Claude Code) entwickelt: Anforderungen, Architektur, Prüfung und Betrieb liegen bei mir, die Tests sichern ab, was die KI schreibt. Zusammen mit nexora-nuxt und PlexCloud (Android, Desktop) sind es fast 100.000 Zeilen in vier Projekten. Live mit Demo-Zugang ohne Registrierung, der Quellcode ist privat.
 
