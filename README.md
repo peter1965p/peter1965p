@@ -13,7 +13,7 @@ Datenbank-Studio, IDE, Mail-Client, Android-Apps und eine eigene Linux-Distribut
 
 Ich entwickle Software, die skaliert — im Web, auf dem Desktop, in der Cloud und auf mobilen Geräten. Ich verbinde moderne Technologien mit tiefem System-Know-how und baue Lösungen, die nicht nur funktionieren, sondern Bestand haben.
 
-📍 Manderscheid, Vulkaneifel · 🌐 [paeffgen-it.de](https://paeffgen-it.de) | [Plexora Project](https://www.plexora.eu)
+📍 Manderscheid, Vulkaneifel · 🌐 [paeffgen-it.de](https://paeffgen-it.de) | [Plexora live ansehen](https://www.plexora.eu) (Demo ohne Registrierung)
 
 [![Sponsor](https://img.shields.io/badge/Sponsor-I%20need%20a%20Dollar%20or%20Coffee-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/peter1965p)
 
@@ -38,6 +38,10 @@ Ich entwickle Software, die skaliert — im Web, auf dem Desktop, in der Cloud u
 
 ### 🚀 Ausgewählte Projekte
 
+**[Job Agent](https://github.com/peter1965p/JobAgent)** — Lokale Desktop-App für die Direktansprache von Firmen: sucht auf Wunsch jede Nacht passende Firmen, findet den Inhaber auf deren Seiten, bewertet die Passung gegen Lebenslauf und Zeugnis und legt morgens einen Bericht samt Mailentwürfen bereit. Datenbank, Suche und Sprachmodell laufen auf dem eigenen Rechner (Ollama, auf Wunsch Claude Code). Versendet wird nur nach deiner Freigabe.
+
+**[Visual Death DB Studio](https://github.com/peter1965p/visual-death-db-studio)** — Datenbank-Studio für PostgreSQL, MySQL/MariaDB, SQL Server, SQLite und DuckDB, Access-Import inklusive. Mit KI, die fragt, bevor sie etwas ändert.
+
 **[Visual Death Studio](https://github.com/peter1965p/visual-death-studio)** — Native Qt-IDE mit Neon-Oberfläche, inspiriert von Visual Studio: Formular-Designer, Debugger, IntelliSense und Claude-Anbindung. Dazu ein **visueller Web-Editor**: Laravel-, React-, Vue- oder HTML-Seiten per Drag & Drop bauen und bearbeiten, die Änderungen landen sauber im Quellcode. Mit Import und Export (Qt Creator, Visual Studio, VS Code …), Git, Live Share, Datenbank-Explorer, Profiler und Selbst-Update über GitHub-Releases.
 
 ![Visual Death Studio – visueller Web-Editor](./asset/vds-visueller-editor.png)
@@ -54,7 +58,7 @@ Ich entwickle Software, die skaliert — im Web, auf dem Desktop, in der Cloud u
 
 ![Visual Death SysUpdate](./asset/vdsu-updates.png)
 
-**[Plexora](https://github.com/peter1965p/plexora)** — CRM, Projekte, HR, Finanzen, Support: eine Plattform statt zehn Tools. Multi-Tenant-SaaS, gebaut von einem Entwickler, der selbst weiß, wie es sich anfühlt, zwischen zehn Systemen zu jonglieren. Review: (https://www.plexora.eu)
+**[Plexora](https://www.plexora.eu)** — CRM, Projekte, HR, Finanzen, Support: eine Plattform statt zehn Tools. Multi-Tenant-SaaS auf AWS (Nuxt 4, Lambda, DynamoDB, Cognito) mit E-Rechnung (XRechnung, ZUGFeRD) und über 1.300 automatischen Tests, gebaut von einem Entwickler, der selbst weiß, wie es sich anfühlt, zwischen zehn Systemen zu jonglieren. Live mit Demo-Zugang ohne Registrierung, der Quellcode ist privat.
 
 ![Plexora Dashboard](asset/plexora.dash.png)
 
@@ -62,7 +66,7 @@ Ich entwickle Software, die skaliert — im Web, auf dem Desktop, in der Cloud u
 
 ![Coding Forever Screenshot](./asset/CF.Dashboard.png)
 
-**[nexora-nuxt](https://github.com/peter1965p/nexora-nuxt)** — Schnelle, individuell steuerbare Website-Engine mit Headless-CMS-Ansatz. Kein Plugin-Wildwuchs, keine Update-Ängste. Live im Einsatz bei paeffgen-it.de.
+**[nexora-nuxt](https://paeffgen-it.de)** — Schnelle, individuell steuerbare Website-Engine mit Headless-CMS-Ansatz. Kein Plugin-Wildwuchs, keine Update-Ängste. Live im Einsatz bei paeffgen-it.de, der Quellcode ist privat.
 ![Nexora Screenshot](./asset/nexora-nuxt.png)
 
 **[wp-Reloaded](https://github.com/peter1965p/wp-Reloaded)** — Echtes, unverändertes WordPress im Kern, kombiniert mit modernem Headless-Frontend.
