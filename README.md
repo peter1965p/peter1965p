@@ -58,7 +58,7 @@ Ich entwickle Software, die skaliert — im Web, auf dem Desktop, in der Cloud u
 
 ![Visual Death SysUpdate](./asset/vdsu-updates.png)
 
-**[Plexora](https://www.plexora.eu)** — CRM, Projekte, HR, Finanzen, Support: eine Plattform statt zehn Tools. Multi-Tenant-SaaS auf AWS (Nuxt 4, Lambda, DynamoDB, Cognito) mit E-Rechnung (XRechnung, ZUGFeRD) und über 1.300 automatischen Tests, gebaut von einem Entwickler, der selbst weiß, wie es sich anfühlt, zwischen zehn Systemen zu jonglieren. Live mit Demo-Zugang ohne Registrierung, der Quellcode ist privat.
+**[Plexora](https://www.plexora.eu)** — CRM, Projekte, HR, Finanzen, Support: eine Plattform statt zehn Tools. Multi-Tenant-SaaS auf AWS (Nuxt 4, Lambda, DynamoDB, Cognito) mit E-Rechnung (XRechnung, ZUGFeRD) und über 1.300 automatischen Tests. Mit KI-Unterstützung (Claude Code) entwickelt: Anforderungen, Architektur, Prüfung und Betrieb liegen bei mir, die Tests sichern ab, was die KI schreibt. Zusammen mit nexora-nuxt und PlexCloud (Android, Desktop) sind es fast 100.000 Zeilen in vier Projekten. Live mit Demo-Zugang ohne Registrierung, der Quellcode ist privat.
 
 ![Plexora Dashboard](asset/plexora.dash.png)
 
@@ -82,7 +82,7 @@ Ich entwickle Software, die skaliert — im Web, auf dem Desktop, in der Cloud u
 
 ### 💡 Arbeitsweise
 
-Ich arbeite schnell, strukturiert und eigenverantwortlich. Ich liebe es, komplexe Systeme zu erschaffen, moderne Technologien zu kombinieren und Lösungen zu bauen, die sich wie Produkte anfühlen — nicht wie Prototypen.
+Ich arbeite schnell, strukturiert und eigenverantwortlich. KI ist mein tägliches Werkzeug: Ich entscheide, prüfe und verantworte, was in Produktion geht. Ich liebe es, komplexe Systeme zu erschaffen, moderne Technologien zu kombinieren und Lösungen zu bauen, die sich wie Produkte anfühlen — nicht wie Prototypen.
 
 Kundenspezifische Projekte bleiben aus Diskretionsgründen privat — was du hier siehst, ist die eigene/offene Seite meiner Arbeit.
 
